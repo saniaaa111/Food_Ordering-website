@@ -1,0 +1,22 @@
+import logo from './logo.png'
+import add_icon from './add_icon.png'
+import order_icon from './order_icon.png'
+import profile_image from './profile_image.png'
+import upload_area from './upload_area.png'
+import parcel_icon from './parcel_icon.png'
+import my_profile from './my_profile.jpg'
+//import myLogo from './myLogo.png'
+
+export const assets ={
+    logo,
+  //  myLogo,
+    add_icon,
+    order_icon,
+    profile_image,
+    upload_area,
+    parcel_icon,
+    my_profile,
+
+}
+
+export const url = 'http://localhost:4000'
